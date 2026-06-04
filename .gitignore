@@ -1,0 +1,24 @@
+# Logs
+.gstash_logs
+
+# Environment secrets
+.env
+
+# gstash meta (contains tokens/keys)
+gstash_meta.json
+config.json
+
+# Built binary
+cli
+
+# Nix build result symlink
+result
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
